@@ -1,310 +1,557 @@
-# Research papers in this folder (student-friendly guide)
+# Research Papers Guide (Student-Friendly, Comprehensive)
 
-## Scope and notes
-- **Included**: research papers/theses/articles found as readable PDFs in this repo (root Dangme-related papers and `NLP,NMT/` papers).
-- **Excluded by your request**: your personal research paper/work in `Topic and basic ideas/` (e.g., *Digitalising Ghanaian Languages...* drafts), scripts/code (`.py`), generated outputs (`.txt/.csv` artifacts), unpacked zip/docx working files, and personal working documents.
-- **Broken/placeholder files (not summarized as papers)**: these files are very small and appear incomplete/unreadable as papers: `Dangme Bible - Gospel of John.pdf` (146 B), `Dangme clausal connective ne.pdf` (199 B), `Compounding in Dangme.pdf`, `Dangme adverbs and adverbials.pdf`, `Dangme Riddles.pdf`, `Dangme traditional work songs.pdf`, `Dangme-English Dictionary.pdf`, `Lexical Causative Constructions in Dangme.pdf`, `Lexical Marking of Information Structure in Dangme.pdf`, `NEW ORTHOGRAPHIES FOR GA AND DANGME.pdf` (small duplicate/stub), `Pronominalization in Dangme.pdf`, and `The structure and function of Dangme adverbs and adverbials.pdf`.
-- **Copyright**: summaries below are original explanatory overviews for study purposes; they do not reproduce copyrighted paper text. Use the source links for the official versions.
+This guide explains the research papers in this repository for university students. It is organized by study level so you can start where you are comfortable and move up.
+
+## How to use this guide
+
+- **Bachelor's level**: Good starting points. Focus on core ideas, context, and vocabulary. You can understand most of these with introductory linguistics, African studies, translation, or NLP background.
+- **Master's level**: More technical or analytical. Expect closer reading, methods, data analysis, and theoretical framing.
+- **PhD level**: Deep, specialized, or original research contributions (including theses). Expect dense argumentation, detailed evidence, and field-specific methods.
+- **Advanced research papers**: Frontier/current research, large-scale benchmarks, state-of-the-art NLP/ASR/LLM work, or highly specialized studies. Best for advanced graduate students, researchers, or final-year projects with strong supervision.
+
+> **Note**: Some papers can fit more than one level. The placement here is a practical reading-level recommendation, not a judgment of quality.
+
+## Scope and exclusions
+
+- **Included**: Readable research papers/theses/articles in this repo (root Dangme-related papers and `NLP,NMT/` papers).
+- **Excluded by request**: Personal research paper/work in `Topic and basic ideas/` (e.g., *Digitalising Ghanaian Languages...* drafts), scripts/code (`.py`), generated outputs (`.txt/.csv` artifacts), unpacked zip/docx working files, and personal working documents.
+- **Broken/placeholder files (not summarized as full papers)**: `Dangme Bible - Gospel of John.pdf` (146 B), `Dangme clausal connective ne.pdf` (199 B), `Compounding in Dangme.pdf`, `Dangme adverbs and adverbials.pdf`, `Dangme Riddles.pdf`, `Dangme traditional work songs.pdf`, `Dangme-English Dictionary.pdf`, `Lexical Causative Constructions in Dangme.pdf`, `Lexical Marking of Information Structure in Dangme.pdf`, `NEW ORTHOGRAPHIES FOR GA AND DANGME.pdf` (small duplicate/stub), `Pronominalization in Dangme.pdf`, `The structure and function of Dangme adverbs and adverbials.pdf`.
+- **Copyright**: These are original explanatory summaries for study purposes. They do not reproduce copyrighted paper text. Use the source links for official versions and cite the original work.
+
+## Quick reading roadmap
+
+1. **Start with context**: Kropp Dakubu (1987), Dangme language overview, Ghanaian NLP landscape.
+2. **Build core linguistics**: negation, interrogatives, serial verbs, locatives, tone, compounds.
+3. **Move to culture/translation**: Bible translation studies, names, dirges, songs, euphemisms.
+4. **Go technical**: SOAS theses, historical/comparative work, NLP benchmarks, transfer learning, LLM evaluation.
 
 ---
 
-## A. Dangme language, linguistics, literature, and culture papers
+## A. Bachelor's Level (Foundational / Accessible)
 
-### 1) A phonetic and phonological study of the nominal piece in Adangme (1967, SOAS thesis)
-- **Author**: E. O. Apronti (commonly cited as Apronti/Suckle in some bibliographies; file title in repo: *Adangme nominal piece phonology*).
-- **Source**: [SOAS Research Repository record](https://soas-repository.worktribe.com/output/396002/a-phonetic-and-phonological-study-of-the-nominal-piece-in-adangme)
-- **What it is**: A doctoral thesis studying how nouns/noun phrases ("nominal piece") sound and are organized in Adangme/Dangme.
-- **What it talks about**: Phonetics (actual speech sounds), phonology (sound patterns/rules), syllable/prosodic structure, and how nominal forms are built and pronounced.
-- **Why it matters for students**: It is foundational for understanding Dangme sound structure. Useful when you need evidence about pronunciation, tone/syllable behavior, or historical/descriptive phonology claims.
-- **How to read it**: Start with the introduction and phonological analysis chapters; use examples/tables to connect abstract sound rules to real Dangme words.
+These papers are good entry points for undergraduate students. Focus on understanding the main question, key examples, and why the topic matters.
 
-### 2) A comparative study of Ga and Adangme with special reference to the verb (1968, SOAS PhD thesis)
-- **Author**: M. E. Kropp Dakubu (Mary Esther Kropp Dakubu).
-- **Source**: [SOAS Research Repository / thesis record](https://eprints.soas.ac.uk/26205/1/618_A_comparative_study_of_Ga_and.pdf) | [SOAS record page](https://soas-repository.worktribe.com/citation/418447?format=html)
-- **What it is**: A comparative historical/descriptive linguistics thesis on Ga and Adangme (Dangme).
-- **What it talks about**: Phonological systems of both languages, regular sound correspondences, reconstruction of proto-Ga-Adangme features, and detailed verb grammar/comparison.
-- **Why it matters**: A core reference for anyone studying Ga-Dangme relationships, verb structure, or historical linguistics in Ghanaian languages.
-- **Student tip**: Read it in three parts: phonology comparison, verb/grammar comparison, then reconstruction/conclusions. You don't need to master every reconstruction detail on first pass—focus on what it proves about relatedness.
+### 1. Adangme Language (2020, Qeios)
+- **Source**: [Qeios: Adangme Language](https://www.qeios.com/read/definition/Adangme%20Language)
+- **Area**: Language overview / reference
+- **What it is about**: A short overview of the Adangme/Dangme language—its classification, where it is spoken, and general linguistic/social context.
+- **Key concepts**: Kwa languages, Ga-Dangme, language classification, dialects, language use.
+- **What students should learn**: How to place Dangme in the broader African language family and what basic facts matter before reading deeper studies.
+- **Suggested use**: Read first as orientation; verify details with peer-reviewed sources.
 
-### 3) New orthographies for Ga and Dangme (1969)
-- **Author**: E. O. Apronti.
+### 2. New orthographies for Ga and Dangme (1969) — E. O. Apronti
 - **Source**: [MSU African e-Journals Project PDF](https://pdfproc.lib.msu.edu/?file=%2FDMC%2FAfrican+Journals%2Fpdfs%2FInstitue+of+African+Studies+Research+Review%2F1969v6n1%2Fasrv006001005.pdf) | [Digital Repository record](https://d.lib.msu.edu/asrv/192)
-- **What it is**: A short research report on orthography reform decisions.
-- **What it talks about**: Why and how Ga and Dangme writing systems were revised; symbol choices (e.g., digraphs/special letters), spelling rules, and practical standardization.
-- **Why it matters**: Helps students understand that writing systems are designed decisions, not just "natural" spellings. Useful for language documentation, literacy, and Bible/education translation history.
-- **Student tip**: Pair it with modern Dangme orthography resources to see what changed and what remained.
+- **Area**: Orthography / language planning
+- **What it is about**: Decisions behind writing-system reforms for Ga and Dangme, including letter choices and spelling conventions.
+- **Key concepts**: Orthography, standardization, digraphs, spelling rules, literacy.
+- **What students should learn**: Writing systems are designed through linguistic and practical decisions; orthography affects education, publishing, and identity.
+- **Questions to ask**: Why choose one symbol over another? Who benefits from standardization? What challenges remain?
 
-### 4) The Dangme Language: An Introductory Survey (1987)
-- **Author**: Mary Esther Kropp Dakubu.
-- **Source**: [WALS reference record](https://wals.info/refdb/record/Kropp-1987) (book: *The Dangme Language: An Introductory Survey*, Macmillan/Unimax). Also see [Dangme language overview](https://en.wikipedia.org/wiki/Dangme_language) for bibliographic context.
-- **What it is**: A foundational introductory grammar/survey of Dangme.
-- **What it talks about**: Broad coverage of Dangme structure—sounds, grammar, sentence patterns, and key linguistic features—intended as an introductory but scholarly survey.
-- **Why it matters**: Often the starting point for Dangme linguistic research. If you read one descriptive reference before specialized papers, this is a strong candidate.
-- **Student tip**: Use it as a map: when a later paper says "Dangme has X structure," check this survey for the basic system.
-
-### 5) Tone Metathesis in the Dangme Imperative (1991)
-- **Author**: M. E. Kropp Dakubu.
-- **Source**: [Author/publication trail via Google Scholar profile](https://scholar.google.com/citations?user=lcxexgsAAAAJ&hl=en) (locate the specific article entry from Kropp Dakubu's works; verify publisher page/DOI in the paper front matter).
-- **What it is**: A phonology paper on tone behavior in commands/imperatives.
-- **What it talks about**: "Tone metathesis" means tones swap/move in a patterned way. The paper examines how Dangme imperative forms change tone and what rule explains it.
-- **Why it matters**: Shows that tone is not decorative—it carries grammatical meaning. Good for students learning autosegmental/tonal phonology.
-- **Student tip**: Draw the tone pattern before and after the imperative change; visualizing makes metathesis easier.
-
-### 6) Interrogative Constructions in Dangme (2016)
-- **Author**: Regina Oforiwah Caesar.
-- **Source**: [IISTE Journal of Literature, Languages and Linguistics article page](https://iiste.org/Journals/index.php/JLLL/article/view/30129) | [PDF](https://iiste.org/Journals/index.php/JLLL/article/download/30129/30939)
-- **What it is**: A descriptive syntax paper on question forms.
-- **What it talks about**: How Dangme forms yes/no questions, content questions (who/what/where), alternative questions, and related interrogative structures.
-- **Why it matters**: Useful for syntax students, language learners, and translation/NLP work because question formation reveals sentence structure.
-- **Student tip**: Make a table of question type → marker/word order → example meaning.
-
-### 7) Serial Verb Constructions in Dangme (2016)
-- **Author**: Regina Oforiwah Caesar.
-- **Source**: [IISTE article page](https://iiste.org/Journals/index.php/JLLL/article/view/29643)
-- **What it is**: A syntax-semantics paper on serial verbs.
-- **What it talks about**: Serial verb constructions are sequences of verbs sharing aspects of one event/clause (common in West African languages). The paper analyzes their structure and meaning in Dangme.
-- **Why it matters**: Helps students understand that not all languages express multi-part events the same way English does (with conjunctions or subordination).
-- **Student tip**: Compare a Dangme serial verb example with an English translation to see what is packed into one clause.
-
-### 8) The participle form of causative verbs in Dangme (2017)
-- **Author**: Regina Oforiwah Caesar.
-- **Source**: [ResearchGate record](https://www.researchgate.net/publication/347881863_The_participle_form_of_causative_verbs_in_Dangme) | [UBP/BJLL article page](https://www.ubplj.org/index.php/bjll/article/view/1174)
-- **What it is**: A morphology-syntax-semantics study of participles derived from causative verbs.
-- **What it talks about**: Causatives express "make/cause someone to do/be something." The paper examines how these verbs become participial forms and what grammatical/semantic roles those forms play.
-- **Why it matters**: Useful for understanding verb derivation, argument structure, and how languages encode cause and result.
-- **Student tip**: Track who is the causer, who is affected, and what state/change the participle describes.
-
-### 9) A Comparative Study of Affixation in Akan and Dangme (2019)
-- **Author(s)**: See paper front matter (repo filename indicates comparative Akan-Dangme affixation study).
-- **Source**: [Journal/author source to verify via paper DOI/front matter; search record](https://www.researchgate.net/search/publication?q=A%20Comparative%20Study%20of%20Affixation%20in%20Akan%20and%20Dangme)
-- **What it is**: A comparative morphology paper.
-- **What it talks about**: Affixes are prefixes/suffixes/other attached morphemes. The paper compares how Akan and Dangme use affixes to build words and grammatical meanings.
-- **Why it matters**: Good for students learning morphology and cross-language comparison methods.
-- **Student tip**: Build a chart: affix type, position, function, example, Akan vs Dangme similarity/difference.
-
-### 10) Mark 1-12 in the Dangme translation of the Bible (2019)
-- **Author(s)**: See paper front matter (translation/biblical studies paper).
-- **Source**: [Locate via journal/DOI in the PDF front matter; Google Scholar query](https://scholar.google.com/scholar?q=%22Mark+1-12+in+the+Dangme+translation+of+the+Bible%22)
-- **What it is**: A translation analysis of selected biblical text in Dangme.
-- **What it talks about**: How meaning from biblical Greek/English source traditions is rendered in Dangme, including translation choices, equivalence, and cultural/linguistic fit.
-- **Why it matters**: Useful for translation studies, theology students, and linguists interested in semantic/pragmatic transfer.
-- **Student tip**: Pick a few verses and compare source meaning, Dangme rendering, and translation strategy (literal, dynamic, cultural adaptation).
-
-### 11) A Morphosyntactic Analysis of Dangme Allusive Names (2019)
-- **Author**: Regina Oforiwah Caesar.
-- **Source**: [KCI article record](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002511417) | [Sejong Journal PDF](https://www.sejongjul.org/download/download_pdf?pid=jul-20-2-53)
-- **What it is**: A linguistics paper on personal/allusive names.
-- **What it talks about**: How Dangme allusive names are formed (morphology) and how they function in sentence/phrase structure (syntax), while also carrying cultural meaning.
-- **Why it matters**: Shows that names are not just labels—they can encode grammar, history, values, and social messages.
-- **Student tip**: Analyze each name as both a linguistic object and a cultural text.
-
-### 12) Adangme Language (2020, Qeios entry/article)
-- **Author(s)**: Qeios entry (see source page for contributor/version).
-- **Source**: [Qeios: Adangme Language](https://www.qeios.com/read/definition/Adangme%20Language) (verify exact version matching the PDF)
-- **What it is**: A short reference-style overview.
-- **What it talks about**: Basic classification, location/speakers, and linguistic/social context of Adangme/Dangme.
-- **Why it matters**: Good quick orientation, but not a substitute for peer-reviewed primary research.
-- **Student tip**: Use as a starting summary, then confirm details in Kropp Dakubu, SOAS theses, or peer-reviewed papers.
-
-### 13) Etymology of Words in Akan, Dangme and Ewe (2020)
-- **Author(s)**: See paper front matter.
-- **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22Etymology+of+Words+in+Akan%2C+Dangme+and+Ewe%22)
-- **What it is**: A comparative historical/lexical study.
-- **What it talks about**: Possible word origins, cognates, borrowings, and semantic development across three Ghanaian languages.
-- **Why it matters**: Helps students distinguish inherited words from borrowed words and understand language contact.
-- **Student tip**: Be careful: similar words can mean borrowing, shared ancestry, or coincidence. Look for systematic sound correspondences.
-
-### 14) Evaluation of Translation of the Dangme Bible (2020)
-- **Author(s)**: See paper front matter.
-- **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22Evaluation+of+Translation+of+the+Dangme+Bible%22)
-- **What it is**: A translation-evaluation study.
-- **What it talks about**: Assesses how effectively the Dangme Bible conveys meaning, style, and theological/literal intent; may discuss readability, equivalence, or cultural appropriateness.
-- **Why it matters**: Useful for translation studies, linguistics, and religious studies students evaluating translation quality criteria.
-- **Student tip**: Identify the evaluation framework used (e.g., equivalence, skopos, readability, faithfulness) before judging conclusions.
-
-### 15) Locative Constructions in Dangme (2020)
-- **Author**: Regina Oforiwah Caesar.
-- **Source**: [Issues in Language Studies PDF](https://pdfs.semanticscholar.org/1133/fd4e134003c6a52c9a608ef3aa89f37f9e28.pdf) | [ResearchGate record](https://www.researchgate.net/publication/347383328_Locative_Constructions_in_Dangme)
-- **What it is**: A syntax/semantics paper on location expressions.
-- **What it talks about**: How Dangme expresses where something is, where it moves, or how it is positioned—using postpositions, locative nouns, positional verbs, and change-of-location verbs.
-- **Why it matters**: Spatial language reveals how grammar encodes physical/cognitive space; valuable for typology and language documentation.
-- **Student tip**: Separate "static location" (at/in/on) from "motion/location change" (into/out of/toward).
-
-### 16) Dialectal variation in lexical borrowings in Dangme (2022)
-- **Author(s)**: See paper front matter.
-- **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22Dialectal+variation+in+lexical+borrowings+in+Dangme%22)
-- **What it is**: A sociolinguistics/language-contact study.
-- **What it talks about**: How different Dangme dialects borrow words differently, likely influenced by neighboring languages/contact settings.
-- **Why it matters**: Shows that a "language" is not uniform; dialects have different histories and contact pressures.
-- **Student tip**: Map dialects and neighboring contact languages while reading—it makes borrowing patterns clearer.
-
-### 17) Saving the Ga-Dangme Language from Extinction (2022)
-- **Author(s)**: See paper front matter.
+### 3. Saving the Ga-Dangme Language from Extinction (2022)
 - **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22Saving+the+Ga-Dangme+Language+from+Extinction%22)
-- **What it is**: A language endangerment/revitalization-oriented paper.
-- **What it talks about**: Social, educational, and policy factors affecting Ga-Dangme vitality, and proposed strategies for preservation/revitalization.
-- **Why it matters**: Connects linguistics to community, identity, education, and policy.
-- **Student tip**: Distinguish symptoms (declining use) from causes (policy, prestige, urbanization, schooling) and from interventions (teaching, media, documentation).
+- **Area**: Language vitality / sociolinguistics
+- **What it is about**: The social and educational pressures affecting Ga-Dangme and possible strategies for preservation/revitalization.
+- **Key concepts**: Language endangerment, language shift, revitalization, prestige, policy, intergenerational transmission.
+- **What students should learn**: Language survival depends on community use, institutions, attitudes, and policy—not only documentation.
+- **Questions to ask**: Is the language truly endangered or shifting in domain? Which interventions are realistic?
 
-### 18) Sociolinguistic Analysis of Cloth Names among the Ga and Dangme (2022)
-- **Author(s)**: See paper front matter.
+### 4. Sociolinguistic Analysis of Cloth Names among the Ga and Dangme (2022)
 - **Source**: [JCSLL article page](https://www.jcsll.gta.org.uk/index.php/home/article/view/161)
-- **What it is**: A sociolinguistic/cultural semantics study.
-- **What it talks about**: Cloth names and what they communicate socially—identity, values, history, messages, and community practices among Ga and Dangme people.
-- **Why it matters**: Great example of language in culture: words/names carry social meaning beyond dictionary definitions.
-- **Student tip**: For each cloth name, note linguistic form, literal meaning, social message, and context of use.
+- **Area**: Sociolinguistics / cultural semantics
+- **What it is about**: The meanings and social functions of cloth names in Ga and Dangme communities.
+- **Key concepts**: Onomastics, cultural meaning, identity, symbolism, social communication.
+- **What students should learn**: Names can carry messages, values, history, and social commentary.
+- **Suggested activity**: Collect examples (from the paper) and classify them by message type: moral, historical, humorous, relational, etc.
 
-### 19) Elision in Dangme (2024)
-- **Author(s)**: See paper front matter (often Caesar in recent Dangme phonology/morphophonology work; verify in PDF).
-- **Source**: [Sejong Journal of Universal Language](https://www.sejongjul.org/archive/view_article?pid=jul-25-1-1)
-- **What it is**: A phonology/morphophonology paper.
-- **What it talks about**: Elision is the omission of sounds/segments in speech or word formation. The paper describes where and why elision happens in Dangme.
-- **Why it matters**: Helps students understand natural speech processes and how they affect word forms, spelling, and analysis.
-- **Student tip**: Compare underlying form vs. spoken/realized form; mark which segment disappears and what triggers it.
-
-### 20) Translation of *Hypokrites* in the Gospels as *Osatotse* in Dangme Bible Translations (2024)
-- **Author(s)**: See paper front matter.
-- **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22Translation+of+Hypokrites+in+the+Gospels+as+Osatotse+in+Dangme+Bible+Translations%22)
-- **What it is**: A focused Bible-translation terminology study.
-- **What it talks about**: Examines one key term (*hypocrites/osatotse*) to evaluate semantic accuracy, cultural resonance, and theological implications of translation choices.
-- **Why it matters**: Shows how one word choice can shape interpretation. Excellent for translation, semantics, and religious studies.
-- **Student tip**: Ask: what does the source term mean in its original context? What does the Dangme term mean to speakers? Where do they overlap or diverge?
-
-### 21) Dangme death-prevention names: a socio-onomastic study (2025)
-- **Author(s)**: See paper front matter.
-- **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22Dangme+death-prevention+names+socio-onomastic+study%22)
-- **What it is**: A socio-onomastics paper (study of names in society).
-- **What it talks about**: Names given to protect children or respond to death-related family experiences; their cultural meanings, beliefs, and social functions.
-- **Why it matters**: Useful for anthropology, linguistics, and African studies students studying naming practices and worldview.
-- **Student tip**: Treat names as data: what belief, event, or hope does each name encode?
-
-### 22) Double negatives in the Dangme Bible (2025)
-- **Author(s)**: See paper front matter.
-- **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22Double+negatives+in+the+Dangme+Bible%22)
-- **What it is**: A linguistics/translation study of negation patterns.
-- **What it talks about**: How double negation appears in Dangme biblical text—whether it is natural Dangme grammar, translation influence, emphasis, or stylistic effect.
-- **Why it matters**: Negation is a core grammar topic; this also shows how translation can interact with natural language structure.
-- **Student tip**: Compare with general Dangme negation descriptions (e.g., Caesar 2012/Negation in Dangme) before drawing conclusions.
-
-### 23) The aesthetics of the Dangme dirge (2025)
-- **Author(s)**: See paper front matter.
+### 5. The aesthetics of the Dangme dirge (2025)
 - **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22The+aesthetics+of+the+Dangme+dirge%22)
-- **What it is**: A literary/cultural analysis.
-- **What it talks about**: Dangme dirges as artistic performances—language, imagery, emotion, structure, and cultural function in mourning.
-- **Why it matters**: Connects language study to oral literature, performance, and cultural expression.
-- **Student tip**: Analyze both form (repetition, metaphor, rhythm, tone) and function (grief, memory, community).
+- **Area**: Oral literature / cultural studies
+- **What it is about**: The artistic and cultural features of Dangme dirges, including language, imagery, emotion, and performance.
+- **Key concepts**: Dirge, oral literature, aesthetics, metaphor, performance, mourning.
+- **What students should learn**: Oral genres are structured art forms with social functions, not just spontaneous speech.
+- **Suggested activity**: Analyze a dirge excerpt for theme, imagery, repetition, and communal purpose.
 
-### 24) DONDO: ASR models for African languages incl. Dangme (2026, arXiv)
-- **Author(s)**: See arXiv paper page (DONDO project team).
-- **Source**: [arXiv search: DONDO ASR African languages Dangme](https://arxiv.org/search/?query=DONDO+ASR+African+languages+Dangme&searchtype=all&source=header)
-- **What it is**: A modern NLP/speech technology paper.
-- **What it talks about**: Building/evaluating automatic speech recognition (ASR) models for African languages, including Dangme. Likely covers data, model training, evaluation, and low-resource challenges.
-- **Why it matters**: Bridges traditional language documentation and modern AI tools. Useful for students in linguistics, CS, or digital humanities.
-- **Student tip**: Focus on data size/quality, evaluation metrics (e.g., WER/CER), and what makes Dangme low-resource for ASR.
-
-### 25) Negation in Dangme (Regina Oforiwah Caesar)
-- **Author**: Regina Oforiwah Caesar.
-- **Source**: [Cascadilla Proceedings Project abstract/paper page](http://www.lingref.com/cpp/acal/41/abstract2733.html) | [PDF](http://www.lingref.com/cpp/acal/41/paper2733.pdf)
-- **What it is**: A descriptive syntax/morphology paper.
-- **What it talks about**: Negative markers in Dangme (forms like [wē]/[bé]/[-í]/tonal variants depending on analysis), where they appear, and how verb form affects choice.
-- **Why it matters**: Negation is fundamental in grammar and translation; this paper gives concrete Dangme patterns.
-- **Student tip**: Make a paradigm table by tense/aspect/verb shape and observe which negative form appears.
-
-### 26) Noun-Noun compounds in Dangme
-- **Author(s)**: See paper front matter (commonly associated with Lawer/Appah in published versions; verify exact authors in your PDF).
-- **Source**: [SKASE/JTL PDF (published version)](http://www.skase.sk/Volumes/JTL44/pdf_doc/01.pdf)
-- **What it is**: A morphology paper on compound word formation.
-- **What it talks about**: How two nouns combine into one compound, what the head/modifier relationship is, and how meaning is interpreted (endocentric/exocentric patterns).
-- **Why it matters**: Compound analysis helps with vocabulary structure, lexicography, and NLP tokenization/morphology.
-- **Student tip**: For each compound, identify the head, the modifier, and whether meaning is predictable from parts.
-
-### 27) Some features of tone in Dangme
-- **Author(s)**: See paper front matter.
-- **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22Some+features+of+tone+in+Dangme%22)
-- **What it is**: A phonology paper focused on tone.
-- **What it talks about**: Tonal contrasts, tone functions, and tonal behavior in Dangme words/grammar.
-- **Why it matters**: Tone in Dangme can distinguish meaning and grammatical function; ignoring it leads to wrong analysis.
-- **Student tip**: Always record/mark tone when collecting Dangme examples.
-
-### 28) Syntax and semantics of phrasal verbs in Dangme
-- **Author(s)**: See paper front matter.
-- **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22Syntax+and+semantics+of+phrasal+verbs+in+Dangme%22)
-- **What it is**: A syntax-semantics interface paper.
-- **What it talks about**: Verb + particle/associated element combinations and how their structure maps to meaning.
-- **Why it matters**: Useful for understanding multi-word verb expressions and for translation/lexical description.
-- **Student tip**: Test whether meaning is compositional (predictable from parts) or idiomatic.
-
-### 29) Literary analysis of selected Dangme War Songs
-- **Author(s)**: See paper front matter.
-- **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22Literary+analysis+of+selected+Dangme+War+Songs%22)
-- **What it is**: A literary/oral-literature study.
-- **What it talks about**: Themes, imagery, performance, historical memory, and stylistic devices in Dangme war songs.
-- **Why it matters**: Gives cultural and historical context through oral art; useful for literature, history, and ethnomusicology students.
-- **Student tip**: Look for recurring symbols, audience function, and how language creates collective identity.
-
-### 30) Literary appreciation of Dangme play songs
-- **Author(s)**: See paper front matter.
+### 6. Literary appreciation of Dangme play songs (file in repo)
 - **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22Literary+appreciation+of+Dangme+play+songs%22)
-- **What it is**: A literary appreciation/analysis of play songs.
-- **What it talks about**: Structure, style, humor, social learning, and performance features of songs used in play/community contexts.
-- **Why it matters**: Shows how language is learned and performed socially, not only in formal texts.
-- **Student tip**: Pay attention to repetition, call-and-response, and social purpose.
+- **Area**: Oral literature / folklore
+- **What it is about**: The style, structure, and social role of Dangme play songs.
+- **Key concepts**: Play songs, repetition, rhythm, call-and-response, socialization.
+- **What students should learn**: Children's or community play songs can teach language, values, and social norms.
+- **Suggested activity**: Identify how form (rhythm/repetition) supports function (play, learning, memory).
 
-### 31) Euphemistic expressions in Dangme
-- **Author(s)**: See paper front matter.
+### 7. Literary analysis of selected Dangme War Songs (file in repo)
+- **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22Literary+analysis+of+selected+Dangme+War+Songs%22)
+- **Area**: Oral literature / history/culture
+- **What it is about**: Themes, imagery, and cultural-historical meaning in selected Dangme war songs.
+- **Key concepts**: Oral poetry, symbolism, identity, courage, historical memory.
+- **What students should learn**: Songs can preserve history and collective identity while using literary devices.
+- **Suggested activity**: Compare war songs and dirges: how does purpose change language and tone?
+
+### 8. Euphemistic expressions in Dangme (file in repo)
 - **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22Euphemistic+expressions+in+Dangme%22)
-- **What it is**: A sociolinguistics/pragmatics paper.
-- **What it talks about**: Polite/indirect expressions used to talk about sensitive topics (death, bodily functions, taboo, etc.) in Dangme.
-- **Why it matters**: Useful for understanding culture, pragmatics, translation, and respectful communication.
-- **Student tip**: For each euphemism, identify the avoided topic, literal form, intended meaning, and social context.
+- **Area**: Pragmatics / sociolinguistics
+- **What it is about**: Indirect or polite expressions used in Dangme for sensitive or taboo topics.
+- **Key concepts**: Euphemism, taboo, politeness, pragmatics, cultural norms.
+- **What students should learn**: Language choices reflect social values and sensitivity; literal translation can miss social meaning.
+- **Suggested activity**: Create a table: sensitive topic, euphemism, literal meaning, social function.
+
+### 9. Dangme death-prevention names: a socio-onomastic study (2025)
+- **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22Dangme+death-prevention+names+socio-onomastic+study%22)
+- **Area**: Socio-onomastics / anthropology/linguistics
+- **What it is about**: Names given in response to child mortality fears or experiences, and the beliefs/social meanings behind them.
+- **Key concepts**: Personal names, socio-onomastics, belief systems, identity, social history.
+- **What students should learn**: Names can encode family history, spiritual beliefs, and social responses to life events.
+- **Suggested activity**: Analyze names as cultural data: what event, fear, hope, or relationship is expressed?
+
+### 10. The Ghanaian NLP Landscape - A First Look (2024)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22The+Ghanaian+NLP+Landscape+A+First+Look%22+2024)
+- **Area**: NLP overview / Ghanaian languages
+- **What it is about**: An overview of natural language processing resources, progress, and gaps for Ghanaian languages.
+- **Key concepts**: NLP, low-resource languages, datasets, benchmarks, language coverage.
+- **What students should learn**: Building language technology requires data, tools, community, and evaluation—not just models.
+- **Suggested activity**: Identify which Ghanaian languages/tasks have resources and which are underserved.
 
 ---
 
-## B. NLP, NMT, and African language technology papers (`NLP,NMT/`)
+## B. Master's Level (Intermediate / Analytical)
 
-> These papers are useful if you are studying computational methods for African/Ghanaian languages, including low-resource machine translation and language models.
+These papers require more comfort with linguistics, translation theory, or NLP methods. Read them when you can handle terminology and analyze evidence.
 
-| Paper (file) | Source link | What it is about (easy summary) | Why students should read it |
-|---|---|---|---|
-| **A Focus on NMT for African Languages (2019)** | [ACL Anthology search](https://aclanthology.org/search/?q=A+Focus+on+NMT+for+African+Languages+2019) | Early discussion of neural machine translation (NMT) challenges/opportunities for African languages. | Good background on why African languages need tailored NMT approaches. |
-| **A Survey on Low-Resource NMT (2021)** | [ACM/Google Scholar search](https://scholar.google.com/scholar?q=%22A+Survey+on+Low-Resource+Neural+Machine+Translation%22+2021) | Survey of techniques for translating languages with limited data (transfer learning, augmentation, multilingual models, etc.). | Best starting map before reading specialized low-resource papers. |
-| **AFRIDOC-MT - Document-level MT Corpus for African Languages (2025)** | [arXiv/Scholar search](https://scholar.google.com/scholar?q=%22AFRIDOC-MT%22+Document-level+Machine+Translation+Corpus+African+Languages+2025) | Introduces/evaluates a document-level translation dataset for African languages. | Shows why document context matters beyond sentence-by-sentence translation. |
-| **Benchmarking Low-Resource MT Systems (2024)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22Benchmarking+Low-Resource+MT+Systems%22+2024) | Compares MT systems under low-resource conditions. | Teaches how to evaluate models fairly and read benchmark results critically. |
-| **Bridging the Gap - Enhancing LLM Performance for Low-Resource African Languages (2024)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22Bridging+the+Gap%22+Enhancing+LLM+Performance+for+Low-Resource+African+Languages+2024) | Methods to improve large language models on African low-resource languages. | Useful for understanding adaptation/fine-tuning/data strategies. |
-| **Cheetah - NLG for 517 African Languages (2024)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22Cheetah%22+Natural+Language+Generation+517+African+Languages+2024) | Natural language generation across many African languages. | Illustrates scale/multilingual coverage and its tradeoffs. |
-| **Correcting FLORES Evaluation Dataset for Four African Languages (2024)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22Correcting+FLORES+Evaluation+Dataset+for+Four+African+Languages%22+2024) | Identifies/fixes issues in evaluation data for African languages. | Key lesson: bad evaluation data can mislead model comparisons. |
-| **Data Augmentation with Back Translation for Low Resource Languages (2024)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22Data+Augmentation+with+Back+Translation+for+Low+Resource+Languages%22+2024) | Uses back-translation to create synthetic training data. | Practical technique for low-resource MT projects. |
-| **English-Twi Parallel Corpus for MT (2021)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22English-Twi+Parallel+Corpus+for+Machine+Translation%22+2021) | Presents/uses an English-Twi parallel corpus. | Shows the importance of parallel data for Ghanaian languages. |
-| **Findings of WMT2024 English-to-Low Resource Multimodal Translation** | [WMT/ACL Anthology search](https://aclanthology.org/search/?q=WMT2024+English-to-Low+Resource+Multimodal+Translation) | Shared-task findings for low-resource multimodal translation. | Learn how community benchmarks and shared tasks work. |
-| **GhanaNLP Parallel Corpora for Ghanaian Languages (2026)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22GhanaNLP+Parallel+Corpora+for+Ghanaian+Languages%22+2026) | Parallel corpora/resources for Ghanaian languages. | Directly relevant for Ghanaian language MT/NLP research. |
-| **In-Domain African Languages Translation Using LLMs (2025)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22In-Domain+African+Languages+Translation+Using+LLMs%22+2025) | Tests LLM translation in specific domains for African languages. | Shows domain matters (health, legal, etc. can behave differently). |
-| **IrokoBench - Benchmark for African Languages in the Age of LLMs (2024)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22IrokoBench%22+Benchmark+for+African+Languages+in+the+Age+of+LLMs+2024) | Benchmark for evaluating LLMs on African languages. | Good for understanding evaluation design and model weaknesses. |
-| **Low Resource NMT - Benchmark for Five African Languages (2020)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22Low+Resource+NMT%22+Benchmark+for+Five+African+Languages+2020) | Benchmark/results for MT on five African languages. | Useful comparison point for progress over time. |
-| **Low-Resource NMT Using RNNs and Transfer Learning - English-to-Igbo (2025)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22Low-Resource+NMT+Using+RNNs+and+Transfer+Learning%22+English+to+Igbo+2025) | Case study of transfer learning for English-Igbo MT. | Helpful concrete example of low-resource model training. |
-| **Lugha-Llama - Adapting LLMs for African Languages (2025)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22Lugha-Llama%22+Adapting+LLMs+for+African+Languages+2025) | Adapts Llama-style LLMs for African languages. | Shows model adaptation strategies and tradeoffs. |
-| **Masakhane - Machine Translation for Africa (2020)** | [ACL Anthology search](https://aclanthology.org/search/?q=Masakhane+Machine+Translation+for+Africa+2020) | Community-driven African MT initiative and findings. | Important for research ethics, participation, and community-led NLP. |
-| **MMTAfrica - Multilingual MT for African Languages (2021)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22MMTAfrica%22+Multilingual+Machine+Translation+for+African+Languages+2021) | Multilingual MT systems covering multiple African languages. | Learn benefits/limits of multilingual transfer. |
-| **Natural Language Processing for African Languages (2025)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22Natural+Language+Processing+for+African+Languages%22+2025) | Broad overview of NLP for African languages. | Good survey-style entry point. |
-| **NLP for Low-Resource Languages (2024)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22NLP+for+Low-Resource+Languages%22+2024) | General low-resource NLP methods and challenges. | Useful for foundational concepts and vocabulary. |
-| **NMT for Extremely Low-Resource African Languages - Bambara (2020)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22Neural+Machine+Translation+for+Extremely+Low-Resource+African+Languages%22+Bambara+2020) | Case study in extremely low-resource MT (Bambara). | Shows what "extremely low-resource" looks like in practice. |
-| **NMT for Low Resource Languages (2023)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22Neural+Machine+Translation+for+Low+Resource+Languages%22+2023) | NMT methods for low-resource settings. | Good technical overview of common approaches. |
-| **No Language Left Behind - Scaling Human-Centered MT (2022)** | [arXiv:2207.04672](https://arxiv.org/abs/2207.04672) | Meta/NLLB project on large-scale multilingual MT with human-centered evaluation. | Landmark paper; learn data, modeling, and evaluation at scale. |
-| **Nsanku - Evaluating Zero-Shot Translation for Ghanaian Languages (2026)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22Nsanku%22+Evaluating+Zero-Shot+Translation+for+Ghanaian+Languages+2026) | Evaluates zero-shot translation performance for Ghanaian languages. | Very relevant for Ghanaian language MT without direct parallel training. |
-| **NSL-MT - Linguistically Informed Negative Samples for African LRLs (2025)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22NSL-MT%22+Linguistically+Informed+Negative+Samples+African+Low-Resource+Languages+2025) | Uses linguistically informed negative samples to improve MT training/evaluation. | Shows how linguistic knowledge can improve ML systems. |
-| **Survey of Low-Resource Machine Translation (2022)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22Survey+of+Low-Resource+Machine+Translation%22+2022) | Another survey of low-resource MT landscape. | Use alongside the 2021 survey for broader coverage. |
-| **The African Languages Lab (2025)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22The+African+Languages+Lab%22+2025) | Initiative/platform/lab focused on African language tech/resources. | Useful for understanding ecosystem and infrastructure efforts. |
-| **The Ghanaian NLP Landscape - A First Look (2024)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22The+Ghanaian+NLP+Landscape+A+First+Look%22+2024) | Maps Ghanaian NLP resources, tasks, and gaps. | Excellent starting point for Ghana-focused NLP research. |
-| **The State of LLMs for African Languages (2025)** | [Google Scholar search](https://scholar.google.com/scholar?q=%22The+State+of+LLMs+for+African+Languages%22+2025) | Evaluates where LLMs perform well/poorly on African languages. | Helps set realistic expectations and research priorities. |
-| **Towards NMT for African Languages (2018)** | [ACL Anthology search](https://aclanthology.org/search/?q=Towards+Neural+Machine+Translation+for+African+Languages+2018) | Early steps/experiments toward African-language NMT. | Good historical baseline. |
-| **Transfer Learning for Low-Resource NMT (2016)** | [arXiv:1604.02201](https://arxiv.org/abs/1604.02201) | Foundational transfer learning method for low-resource NMT. | Classic paper; explains a core low-resource technique. |
-| **Trivial Transfer Learning for Low-Resource NMT (2018)** | [arXiv:1809.00357](https://arxiv.org/abs/1809.00357) | Simple/effective transfer learning setup for low-resource NMT. | Good practical follow-up to the 2016 transfer learning paper. |
+### 1. The Dangme Language: An Introductory Survey (1987) — M. E. Kropp Dakubu
+- **Source**: [WALS reference record](https://wals.info/refdb/record/Kropp-1987) | [Dangme language overview](https://en.wikipedia.org/wiki/Dangme_language)
+- **Area**: Descriptive linguistics / grammar
+- **What it is about**: A broad survey of Dangme phonology, grammar, and structure.
+- **Key concepts**: Phonology, morphology, syntax, tone, noun classes/structure, grammatical description.
+- **What students should learn**: How to read a language survey as a reference grammar and use it to support later claims.
+- **Suggested use**: Keep it open as a reference while reading more specialized Dangme papers.
+
+### 2. Interrogative Constructions in Dangme (2016) — Regina Oforiwah Caesar
+- **Source**: [IISTE article page](https://iiste.org/Journals/index.php/JLLL/article/view/30129) | [PDF](https://iiste.org/Journals/index.php/JLLL/article/download/30129/30939)
+- **Area**: Syntax
+- **What it is about**: How Dangme forms different question types (polar, content, alternative, etc.).
+- **Key concepts**: Interrogatives, word order, question particles, content questions, polarity.
+- **What students should learn**: Question formation reveals clause structure and grammatical marking strategies.
+- **Suggested activity**: Build a paradigm of question types with glossed examples.
+
+### 3. Serial Verb Constructions in Dangme (2016) — Regina Oforiwah Caesar
+- **Source**: [IISTE article page](https://iiste.org/Journals/index.php/JLLL/article/view/29643)
+- **Area**: Syntax-semantics
+- **What it is about**: How Dangme combines multiple verbs in one construction to express complex events.
+- **Key concepts**: Serial verb construction (SVC), argument sharing, event structure, clause structure.
+- **What students should learn**: Languages can package events differently; SVCs challenge simple English-based assumptions about clauses.
+- **Suggested activity**: Compare SVCs with English coordination/subordination equivalents.
+
+### 4. The participle form of causative verbs in Dangme (2017) — Regina Oforiwah Caesar
+- **Source**: [ResearchGate record](https://www.researchgate.net/publication/347881863_The_participle_form_of_causative_verbs_in_Dangme) | [UBP/BJLL article page](https://www.ubplj.org/index.php/bjll/article/view/1174)
+- **Area**: Morphology/syntax/semantics
+- **What it is about**: How causative verbs form participles and what those forms mean and do grammatically.
+- **Key concepts**: Causative, participle, argument structure, change of state, Role and Reference Grammar.
+- **What students should learn**: Morphological form, syntactic role, and meaning are tightly connected.
+- **Suggested activity**: Identify causer, causee, event, and resulting state in each example.
+
+### 5. Negation in Dangme — Regina Oforiwah Caesar
+- **Source**: [Cascadilla Proceedings Project abstract](http://www.lingref.com/cpp/acal/41/abstract2733.html) | [PDF](http://www.lingref.com/cpp/acal/41/paper2733.pdf)
+- **Area**: Morphosyntax
+- **What it is about**: Negative markers in Dangme, their forms, and how they interact with verb structure.
+- **Key concepts**: Negation, allomorphy, verb morphology, clause structure.
+- **What students should learn**: Negation is not just adding "not"; it can trigger morphological or tonal changes.
+- **Suggested activity**: Make a negation paradigm by verb shape and construction type.
+
+### 6. Locative Constructions in Dangme (2020) — Regina Oforiwah Caesar
+- **Source**: [Issues in Language Studies PDF](https://pdfs.semanticscholar.org/1133/fd4e134003c6a52c9a608ef3aa89f37f9e28.pdf) | [ResearchGate record](https://www.researchgate.net/publication/347383328_Locative_Constructions_in_Dangme)
+- **Area**: Syntax-semantics / spatial language
+- **What it is about**: How Dangme expresses location, position, and movement.
+- **Key concepts**: Locative constructions, postpositions, positional verbs, motion verbs, spatial semantics.
+- **What students should learn**: Spatial meaning is distributed across verbs, nouns, postpositions, and structure.
+- **Suggested activity**: Draw diagrams for static vs. motion locative examples.
+
+### 7. A Morphosyntactic Analysis of Dangme Allusive Names (2019) — Regina Oforiwah Caesar
+- **Source**: [KCI article record](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002511417) | [Sejong Journal PDF](https://www.sejongjul.org/download/download_pdf?pid=jul-20-2-53)
+- **Area**: Morphosyntax / onomastics
+- **What it is about**: The internal structure and grammatical behavior of Dangme allusive names.
+- **Key concepts**: Morphosyntax, allusive names, compounding/phrase structure, semantic meaning.
+- **What students should learn**: Names can be grammatically complex and analytically rich, not just lexical items.
+- **Suggested activity**: Break names into morphemes/parts and explain the resulting meaning.
+
+### 8. Noun-Noun compounds in Dangme
+- **Source**: [SKASE/JTL PDF](http://www.skase.sk/Volumes/JTL44/pdf_doc/01.pdf)
+- **Area**: Morphology
+- **What it is about**: How Dangme forms noun-noun compounds and how their meanings relate to their parts.
+- **Key concepts**: Compounding, endocentric/exocentric, head/modifier, construction morphology.
+- **What students should learn**: Compound meaning is not always fully predictable from parts; structure and interpretation matter.
+- **Suggested activity**: Classify compounds by headedness and semantic relation.
+
+### 9. A Comparative Study of Affixation in Akan and Dangme (2019)
+- **Source**: [ResearchGate search](https://www.researchgate.net/search/publication?q=A%20Comparative%20Study%20of%20Affixation%20in%20Akan%20and%20Dangme)
+- **Area**: Comparative morphology
+- **What it is about**: Similarities and differences in affix use between Akan and Dangme.
+- **Key concepts**: Affixation, prefixes/suffixes, derivation/inflection, comparative analysis.
+- **What students should learn**: Comparative morphology requires careful alignment of form, function, and context.
+- **Suggested activity**: Create a comparison matrix for affix type, function, and productivity.
+
+### 10. Etymology of Words in Akan, Dangme and Ewe (2020)
+- **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22Etymology+of+Words+in+Akan%2C+Dangme+and+Ewe%22)
+- **Area**: Historical linguistics / lexical comparison
+- **What it is about**: Possible origins and relationships of words across Akan, Dangme, and Ewe.
+- **Key concepts**: Etymology, cognates, borrowing, sound correspondence, semantic change.
+- **What students should learn**: Similar-looking words require careful historical evidence before claiming relationship.
+- **Suggested activity**: Evaluate whether proposed word relations are inheritance, borrowing, or chance resemblance.
+
+### 11. Dialectal variation in lexical borrowings in Dangme (2022)
+- **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22Dialectal+variation+in+lexical+borrowings+in+Dangme%22)
+- **Area**: Sociolinguistics / contact linguistics
+- **What it is about**: How borrowing patterns differ across Dangme dialects.
+- **Key concepts**: Dialect variation, lexical borrowing, language contact, donor languages.
+- **What students should learn**: Contact effects are often local and dialect-specific, not uniform across a language.
+- **Suggested activity**: Map dialects against neighboring languages and hypothesize borrowing routes.
+
+### 12. Mark 1-12 in the Dangme translation of the Bible (2019)
+- **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22Mark+1-12+in+the+Dangme+translation+of+the+Bible%22)
+- **Area**: Translation studies / biblical linguistics
+- **What it is about**: Analysis of translation choices in Dangme for selected Gospel passages.
+- **Key concepts**: Equivalence, translation strategy, source/target text, cultural adaptation.
+- **What students should learn**: Translation involves linguistic accuracy, meaning, audience, and theology/culture.
+- **Suggested activity**: Compare 2–3 verses in source and target and classify translation strategies.
+
+### 13. Evaluation of Translation of the Dangme Bible (2020)
+- **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22Evaluation+of+Translation+of+the+Dangme+Bible%22)
+- **Area**: Translation evaluation
+- **What it is about**: Evaluates the quality/effectiveness of the Dangme Bible translation.
+- **Key concepts**: Translation quality assessment, faithfulness, readability, naturalness, equivalence.
+- **What students should learn**: Evaluation criteria must be explicit; "good translation" depends on purpose and audience.
+- **Suggested activity**: Identify the paper's evaluation framework and test it on a sample passage.
+
+### 14. Translation of *Hypokrites* in the Gospels as *Osatotse* in Dangme Bible Translations (2024)
+- **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22Translation+of+Hypokrites+in+the+Gospels+as+Osatotse+in+Dangme+Bible+Translations%22)
+- **Area**: Translation studies / semantics
+- **What it is about**: A close study of one key translation term and its semantic/theological implications.
+- **Key concepts**: Lexical semantics, term choice, cultural resonance, theological meaning.
+- **What students should learn**: One word can change interpretation; term studies are powerful in translation research.
+- **Suggested activity**: Do a semantic field comparison of "hypocrite" and "osatotse".
+
+### 15. Double negatives in the Dangme Bible (2025)
+- **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22Double+negatives+in+the+Dangme+Bible%22)
+- **Area**: Syntax / translation linguistics
+- **What it is about**: The use and interpretation of double negatives in Dangme biblical text.
+- **Key concepts**: Negation, double negation, emphasis, translation interference, naturalness.
+- **What students should learn**: Double negatives can be grammatical, emphatic, or translation-influenced depending on language and context.
+- **Suggested activity**: Compare biblical examples with non-biblical Dangme negation patterns.
 
 ---
 
-## How students can use these papers effectively
+## C. PhD Level (Specialized / Research-Intensive)
 
-1. **Start broad, then go specific**: read Kropp Dakubu (1987) or a survey paper first, then specialized papers.
-2. **Separate description from argument**: note what data the paper uses, what it claims, and what evidence supports it.
-3. **Build a glossary**: tone metathesis, elision, serial verbs, locative construction, affixation, parallel corpus, back-translation, zero-shot MT, etc.
-4. **Compare papers by theme**: e.g., negation papers together; translation/bible papers together; NLP low-resource papers together.
-5. **Track sources carefully**: use the official source links above for citation, and cite the exact version/DOI you read.
+These are best for advanced students or researchers. They often assume background knowledge and involve detailed analysis, original data, or historical reconstruction.
+
+### 1. A phonetic and phonological study of the nominal piece in Adangme (1967) — E. O. Apronti (SOAS thesis)
+- **Source**: [SOAS Research Repository record](https://soas-repository.worktribe.com/output/396002/a-phonetic-and-phonological-study-of-the-nominal-piece-in-adangme)
+- **Area**: Phonetics/phonology / thesis
+- **What it is about**: Detailed analysis of sound patterns and nominal structure in Adangme.
+- **Key concepts**: Nominal piece, prosody, phonetic description, phonological analysis.
+- **Why PhD-level**: Thesis depth, technical phonetic/phonological analysis, and primary descriptive contribution.
+- **How to read**: Focus on data presentation, analytical framework, and how evidence supports phonological claims.
+
+### 2. A comparative study of Ga and Adangme with special reference to the verb (1968) — M. E. Kropp Dakubu (SOAS thesis)
+- **Source**: [SOAS thesis PDF](https://eprints.soas.ac.uk/26205/1/618_A_comparative_study_of_Ga_and.pdf) | [Record page](https://soas-repository.worktribe.com/citation/418447?format=html)
+- **Area**: Historical/comparative linguistics
+- **What it is about**: Comparative phonology and verb grammar of Ga and Adangme, with reconstruction of proto-Ga-Adangme features.
+- **Key concepts**: Sound correspondence, reconstruction, comparative method, verb systems.
+- **Why PhD-level**: Requires understanding of historical linguistics methods and detailed grammatical comparison.
+- **How to read**: Track correspondences, reconstruction logic, and alternative explanations.
+
+### 3. Tone Metathesis in the Dangme Imperative (1991) — M. E. Kropp Dakubu
+- **Source**: [Google Scholar author profile](https://scholar.google.com/citations?user=lcxexgsAAAAJ&hl=en) (locate exact publication entry)
+- **Area**: Theoretical/analytical phonology
+- **What it is about**: A tonal process in imperative forms where tone patterns change in systematic ways.
+- **Key concepts**: Tone, metathesis, imperative, autosegmental phonology, morphological conditioning.
+- **Why PhD-level**: Assumes comfort with tonal analysis and phonological theory.
+- **How to read**: Map underlying and surface tone patterns; evaluate the proposed rule/account.
+
+### 4. Some features of tone in Dangme (file in repo)
+- **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22Some+features+of+tone+in+Dangme%22)
+- **Area**: Phonology
+- **What it is about**: Tonal contrasts and behaviors in Dangme.
+- **Key concepts**: Lexical tone, grammatical tone, tone rules, contour/level tones.
+- **Why PhD-level**: Tone analysis is technical and requires careful phonological reasoning.
+- **How to read**: Pay attention to minimal pairs, tonal environments, and exceptions.
+
+### 5. Syntax and semantics of phrasal verbs in Dangme (file in repo)
+- **Source**: [Google Scholar query](https://scholar.google.com/scholar?q=%22Syntax+and+semantics+of+phrasal+verbs+in+Dangme%22)
+- **Area**: Syntax-semantics interface
+- **What it is about**: Structure and meaning of phrasal/multi-part verb expressions in Dangme.
+- **Key concepts**: Phrasal verbs, compositionality, idiomaticity, argument structure, event semantics.
+- **Why PhD-level**: Interface work requires careful argumentation across form and meaning.
+- **How to read**: Test each example for compositional meaning, syntactic behavior, and semantic constraints.
+
+### 6. Elision in Dangme (2024)
+- **Source**: [Sejong Journal of Universal Language](https://www.sejongjul.org/archive/view_article?pid=jul-25-1-1)
+- **Area**: Phonology/morphophonology
+- **What it is about**: Conditions and patterns under which sounds are omitted in Dangme.
+- **Key concepts**: Elision, deletion, phonological environment, morphophonology.
+- **Why PhD-level**: Requires detailed pattern analysis and careful distinction between phonological and morphological triggers.
+- **How to read**: Build rule summaries from examples and check for competing explanations.
+
+---
+
+## D. Advanced Research Papers (Frontier / Technical / Researcher-Oriented)
+
+These papers are suitable for advanced graduate students, researchers, or students doing thesis work in NLP, speech, or AI for African languages. They often assume familiarity with machine learning, evaluation metrics, and research methods.
+
+### 1. Transfer Learning for Low-Resource NMT (2016)
+- **Source**: [arXiv:1604.02201](https://arxiv.org/abs/1604.02201)
+- **Area**: Neural machine translation / transfer learning
+- **What it is about**: Uses a high-resource parent model to improve translation for a low-resource language pair.
+- **Key concepts**: Transfer learning, parent-child models, low-resource NMT, fine-tuning.
+- **Why advanced**: Foundational but technical; requires understanding of NMT training setups.
+- **Student takeaway**: Data scarcity can be mitigated by transferring knowledge from related or high-resource tasks.
+
+### 2. Trivial Transfer Learning for Low-Resource NMT (2018)
+- **Source**: [arXiv:1809.00357](https://arxiv.org/abs/1809.00357)
+- **Area**: Low-resource NMT
+- **What it is about**: A simpler transfer learning approach for low-resource translation.
+- **Key concepts**: Transfer learning, training simplicity, low-resource adaptation.
+- **Why advanced**: Best understood after basic NMT/transfer learning concepts.
+- **Student takeaway**: Simple methods can be strong baselines; don't assume complexity equals better performance.
+
+### 3. Towards NMT for African Languages (2018)
+- **Source**: [ACL Anthology search](https://aclanthology.org/search/?q=Towards+Neural+Machine+Translation+for+African+Languages+2018)
+- **Area**: African NLP / NMT
+- **What it is about**: Early exploration of neural MT for African languages and the challenges involved.
+- **Key concepts**: Data scarcity, morphology, evaluation, African language NLP.
+- **Why advanced**: Research framing and experimental context are most useful with some NLP background.
+- **Student takeaway**: African-language MT needs both technical and linguistic/data-aware solutions.
+
+### 4. A Focus on NMT for African Languages (2019)
+- **Source**: [ACL Anthology search](https://aclanthology.org/search/?q=A+Focus+on+NMT+for+African+Languages+2019)
+- **Area**: African NMT
+- **What it is about**: Focused discussion/experiments on NMT challenges for African languages.
+- **Key concepts**: Low-resource MT, language-specific challenges, evaluation.
+- **Why advanced**: Useful as a research context paper, not an intro textbook.
+- **Student takeaway**: One-size-fits-all MT systems often underperform for underrepresented languages.
+
+### 5. Masakhane - Machine Translation for Africa (2020)
+- **Source**: [ACL Anthology search](https://aclanthology.org/search/?q=Masakhane+Machine+Translation+for+Africa+2020)
+- **Area**: Community-led NLP / MT
+- **What it is about**: A participatory, community-driven approach to building MT for African languages.
+- **Key concepts**: Participatory research, community ownership, low-resource MT, open collaboration.
+- **Why advanced**: Important for research design/ethics and community methodology.
+- **Student takeaway**: Good NLP for African languages is technical *and* social: who builds it matters.
+
+### 6. Low Resource NMT - Benchmark for Five African Languages (2020)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22Low+Resource+NMT%22+Benchmark+for+Five+African+Languages+2020)
+- **Area**: Benchmarking / MT
+- **What it is about**: Benchmarks MT systems on five African languages in low-resource settings.
+- **Key concepts**: Benchmarking, BLEU/evaluation, low-resource settings, baselines.
+- **Why advanced**: Requires understanding experimental comparison and metrics.
+- **Student takeaway**: Benchmarks create shared measurement, but metric choice affects conclusions.
+
+### 7. NMT for Extremely Low-Resource African Languages - Bambara (2020)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22Neural+Machine+Translation+for+Extremely+Low-Resource+African+Languages%22+Bambara+2020)
+- **Area**: Extremely low-resource MT
+- **What it is about**: Case study on building/evaluating NMT where data is extremely limited.
+- **Key concepts**: Extremely low-resource, data curation, model adaptation.
+- **Why advanced**: Niche experimental setup; useful for research replication/extension.
+- **Student takeaway**: Data constraints can dominate model design decisions.
+
+### 8. A Survey on Low-Resource NMT (2021)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22A+Survey+on+Low-Resource+Neural+Machine+Translation%22+2021)
+- **Area**: Survey / NMT
+- **What it is about**: Reviews methods for low-resource neural machine translation.
+- **Key concepts**: Data augmentation, transfer learning, multilingual models, unsupervised/pivot methods.
+- **Why advanced**: Broad and technical; best after basic MT knowledge.
+- **Student takeaway**: Use surveys to build a taxonomy of methods before choosing a research direction.
+
+### 9. English-Twi Parallel Corpus for MT (2021)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22English-Twi+Parallel+Corpus+for+Machine+Translation%22+2021)
+- **Area**: Dataset/corpus
+- **What it is about**: Parallel data resource for English-Twi machine translation.
+- **Key concepts**: Parallel corpus, data collection, alignment, data quality.
+- **Why advanced**: Dataset papers require careful reading of data creation and limitations.
+- **Student takeaway**: Corpus quality and representativeness are as important as model architecture.
+
+### 10. MMTAfrica - Multilingual MT for African Languages (2021)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22MMTAfrica%22+Multilingual+Machine+Translation+for+African+Languages+2021)
+- **Area**: Multilingual MT
+- **What it is about**: Multilingual translation models covering African languages.
+- **Key concepts**: Multilingual transfer, shared representations, interference/transfer tradeoffs.
+- **Why advanced**: Requires understanding of multilingual model behavior.
+- **Student takeaway**: Multilingual training can help low-resource languages but may introduce competition between languages.
+
+### 11. Survey of Low-Resource Machine Translation (2022)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22Survey+of+Low-Resource+Machine+Translation%22+2022)
+- **Area**: Survey / MT
+- **What it is about**: Another broad survey of techniques and challenges in low-resource MT.
+- **Key concepts**: Low-resource learning, data scarcity, evaluation, augmentation, multilinguality.
+- **Why advanced**: Dense survey; useful for literature review writing.
+- **Student takeaway**: Compare multiple surveys to see consensus and changing trends.
+
+### 12. No Language Left Behind - Scaling Human-Centered MT (2022)
+- **Source**: [arXiv:2207.04672](https://arxiv.org/abs/2207.04672)
+- **Area**: Large-scale multilingual MT
+- **What it is about**: NLLB project aiming to improve MT coverage for many languages, including low-resource ones, with data, modeling, and evaluation work.
+- **Key concepts**: Multilingual NMT, data mining, distillation, human evaluation, toxicity/safety considerations.
+- **Why advanced**: Large, technical, multi-component research project.
+- **Student takeaway**: State-of-the-art MT is a pipeline: data, model, evaluation, deployment, and human feedback.
+
+### 13. NMT for Low Resource Languages (2023)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22Neural+Machine+Translation+for+Low+Resource+Languages%22+2023)
+- **Area**: Low-resource NMT
+- **What it is about**: Methods and experiments for low-resource neural translation.
+- **Key concepts**: Low-resource modeling, training strategies, evaluation.
+- **Why advanced**: Technical comparison paper; best used in a literature review.
+- **Student takeaway**: Look for what changed compared to earlier 2016–2021 low-resource methods.
+
+### 14. NLP for Low-Resource Languages (2024)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22NLP+for+Low-Resource+Languages%22+2024)
+- **Area**: Low-resource NLP overview
+- **What it is about**: Broad methods and challenges for NLP beyond high-resource languages.
+- **Key concepts**: Data scarcity, transfer, multilingual models, annotation, ethics.
+- **Why advanced**: Wide scope; useful for thesis framing.
+- **Student takeaway**: Low-resource NLP requires method adaptation and careful evaluation, not just scaling.
+
+### 15. Benchmarking Low-Resource MT Systems (2024)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22Benchmarking+Low-Resource+MT+Systems%22+2024)
+- **Area**: Evaluation / MT
+- **What it is about**: Compares MT systems in low-resource conditions.
+- **Key concepts**: Benchmarks, metrics, system comparison, error analysis.
+- **Why advanced**: Evaluation methodology is central.
+- **Student takeaway**: Always ask: what dataset, metric, language pair, and domain were used?
+
+### 16. Correcting FLORES Evaluation Dataset for Four African Languages (2024)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22Correcting+FLORES+Evaluation+Dataset+for+Four+African+Languages%22+2024)
+- **Area**: Evaluation data quality
+- **What it is about**: Identifies and corrects problems in an evaluation dataset used for African languages.
+- **Key concepts**: Benchmark quality, annotation errors, evaluation validity, FLORES.
+- **Why advanced**: Data-centric research; crucial for responsible evaluation.
+- **Student takeaway**: A model score is only as trustworthy as the test set.
+
+### 17. Data Augmentation with Back Translation for Low Resource Languages (2024)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22Data+Augmentation+with+Back+Translation+for+Low+Resource+Languages%22+2024)
+- **Area**: Data augmentation / MT
+- **What it is about**: Uses back-translation to generate synthetic parallel data.
+- **Key concepts**: Back-translation, synthetic data, noise vs. utility, low-resource training.
+- **Why advanced**: Practical method with tradeoffs that require experimental judgment.
+- **Student takeaway**: Synthetic data can help, but quality control matters.
+
+### 18. Cheetah - NLG for 517 African Languages (2024)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22Cheetah%22+Natural+Language+Generation+517+African+Languages+2024)
+- **Area**: Multilingual NLG
+- **What it is about**: Natural language generation across a very large set of African languages.
+- **Key concepts**: NLG, multilingual coverage, language diversity, evaluation at scale.
+- **Why advanced**: Large-scale multilingual systems raise evaluation and quality questions.
+- **Student takeaway**: Coverage does not automatically mean equal quality across languages.
+
+### 19. IrokoBench - Benchmark for African Languages in the Age of LLMs (2024)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22IrokoBench%22+Benchmark+for+African+Languages+in+the+Age+of+LLMs+2024)
+- **Area**: LLM benchmarking
+- **What it is about**: A benchmark for evaluating large language models on African languages.
+- **Key concepts**: LLM evaluation, benchmark design, task diversity, African language performance.
+- **Why advanced**: Requires understanding of LLM evaluation limits.
+- **Student takeaway**: LLMs need language- and culture-aware benchmarks, not just translated English tests.
+
+### 20. Findings of WMT2024 English-to-Low Resource Multimodal Translation
+- **Source**: [ACL Anthology search](https://aclanthology.org/search/?q=WMT2024+English-to-Low+Resource+Multimodal+Translation)
+- **Area**: Shared task / multimodal MT
+- **What it is about**: Results and lessons from a shared task on low-resource multimodal translation.
+- **Key concepts**: Shared task, multimodal translation, low-resource evaluation, system comparison.
+- **Why advanced**: Shared-task findings are dense but valuable for research positioning.
+- **Student takeaway**: Shared tasks reveal what works across teams and where the field is stuck.
+
+### 21. Bridging the Gap - Enhancing LLM Performance for Low-Resource African Languages (2024)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22Bridging+the+Gap%22+Enhancing+LLM+Performance+for+Low-Resource+African+Languages+2024)
+- **Area**: LLM adaptation
+- **What it is about**: Techniques for improving LLM performance on low-resource African languages.
+- **Key concepts**: Adaptation, fine-tuning, prompting, data/resource gaps.
+- **Why advanced**: Involves LLM behavior and adaptation strategies.
+- **Student takeaway**: General-purpose LLMs often need targeted adaptation for underrepresented languages.
+
+### 22. AFRIDOC-MT - Document-level MT Corpus for African Languages (2025)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22AFRIDOC-MT%22+Document-level+Machine+Translation+Corpus+African+Languages+2025)
+- **Area**: Document-level MT / corpus
+- **What it is about**: Dataset and/or evaluation for document-level translation in African languages.
+- **Key concepts**: Document-level context, discourse, corpus creation, evaluation.
+- **Why advanced**: Moves beyond sentence-level MT into discourse-aware translation.
+- **Student takeaway**: Document context can change pronouns, terminology, tone, and coherence.
+
+### 23. In-Domain African Languages Translation Using LLMs (2025)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22In-Domain+African+Languages+Translation+Using+LLMs%22+2025)
+- **Area**: LLM translation / domain adaptation
+- **What it is about**: Evaluates LLM translation in specific domains for African languages.
+- **Key concepts**: Domain adaptation, terminology, in-domain evaluation, LLM translation.
+- **Why advanced**: Domain-specific evaluation requires careful experimental design.
+- **Student takeaway**: A model that works in general text may fail in medical/legal/local-domain text.
+
+### 24. Lugha-Llama - Adapting LLMs for African Languages (2025)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22Lugha-Llama%22+Adapting+LLMs+for+African+Languages+2025)
+- **Area**: LLM adaptation
+- **What it is about**: Adapting Llama-based models for African languages.
+- **Key concepts**: Continued pretraining/fine-tuning, multilingual adaptation, tokenization, evaluation.
+- **Why advanced**: Model adaptation details are technical.
+- **Student takeaway**: Adaptation strategy and data quality strongly affect low-resource performance.
+
+### 25. Natural Language Processing for African Languages (2025)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22Natural+Language+Processing+for+African+Languages%22+2025)
+- **Area**: Survey / African NLP
+- **What it is about**: Broad overview of NLP research, resources, and challenges for African languages.
+- **Key concepts**: Resources, tasks, benchmarks, morphology, community, ethics.
+- **Why advanced**: Good for research scoping and literature review.
+- **Student takeaway**: African NLP is a full ecosystem problem: data, tools, people, policy, and evaluation.
+
+### 26. NSL-MT - Linguistically Informed Negative Samples for African LRLs (2025)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22NSL-MT%22+Linguistically+Informed+Negative+Samples+African+Low-Resource+Languages+2025)
+- **Area**: MT training/evaluation method
+- **What it is about**: Uses linguistically informed negative samples to improve MT learning or evaluation for African low-resource languages.
+- **Key concepts**: Negative sampling, linguistic constraints, low-resource MT, model training.
+- **Why advanced**: Methodological paper combining linguistics and ML.
+- **Student takeaway**: Linguistic knowledge can make ML training signals more meaningful.
+
+### 27. The African Languages Lab (2025)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22The+African+Languages+Lab%22+2025)
+- **Area**: Research infrastructure / ecosystem
+- **What it is about**: An initiative/lab/platform supporting African language research and technology.
+- **Key concepts**: Research infrastructure, collaboration, datasets, tooling, community.
+- **Why advanced**: Useful for understanding research ecosystem and project context.
+- **Student takeaway**: Sustainable language tech needs institutions and infrastructure, not only papers.
+
+### 28. The State of LLMs for African Languages (2025)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22The+State+of+LLMs+for+African+Languages%22+2025)
+- **Area**: LLM evaluation
+- **What it is about**: Assesses how current LLMs perform on African languages across tasks/settings.
+- **Key concepts**: LLM evaluation, coverage gaps, performance disparity, prompting/fine-tuning.
+- **Why advanced**: Requires interpreting benchmark results and limitations.
+- **Student takeaway**: "Multilingual" in marketing does not mean equal performance for all languages.
+
+### 29. GhanaNLP Parallel Corpora for Ghanaian Languages (2026)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22GhanaNLP+Parallel+Corpora+for+Ghanaian+Languages%22+2026)
+- **Area**: Dataset/resource
+- **What it is about**: Parallel corpora for Ghanaian languages, supporting MT and other NLP tasks.
+- **Key concepts**: Parallel corpora, data curation, language coverage, licensing/quality.
+- **Why advanced**: Dataset construction details matter for downstream research.
+- **Student takeaway**: Local-language datasets are foundational infrastructure for Ghanaian NLP.
+
+### 30. Nsanku - Evaluating Zero-Shot Translation for Ghanaian Languages (2026)
+- **Source**: [Google Scholar search](https://scholar.google.com/scholar?q=%22Nsanku%22+Evaluating+Zero-Shot+Translation+for+Ghanaian+Languages+2026)
+- **Area**: Zero-shot MT evaluation
+- **What it is about**: Evaluates how well systems translate Ghanaian languages without direct task-specific parallel training.
+- **Key concepts**: Zero-shot translation, evaluation, Ghanaian languages, generalization.
+- **Why advanced**: Requires understanding of zero-shot settings and evaluation pitfalls.
+- **Student takeaway**: Zero-shot can be promising, but it must be tested carefully on real local-language data.
+
+### 31. DONDO: ASR models for African languages incl. Dangme (2026)
+- **Source**: [arXiv search: DONDO ASR African languages Dangme](https://arxiv.org/search/?query=DONDO+ASR+African+languages+Dangme&searchtype=all&source=header)
+- **Area**: Speech recognition / ASR
+- **What it is about**: ASR model development/evaluation for African languages, including Dangme.
+- **Key concepts**: ASR, speech corpora, WER/CER, low-resource speech, multilingual modeling.
+- **Why advanced**: Speech ML evaluation and data issues are technical.
+- **Student takeaway**: Speech technology for Dangme depends on audio data quality, transcription standards, and careful evaluation.
+
+---
+
+## Practical study tips for university students
+
+1. **Read in layers**: abstract/intro → figures/tables/examples → methods → results/discussion.
+2. **Keep a glossary**: write down terms like *tone metathesis*, *serial verb construction*, *elision*, *back-translation*, *zero-shot*, *WER*.
+3. **Use a comparison table**: for similar papers, track research question, data, method, findings, and limitations.
+4. **Check the source**: use the provided source links for citation details (authors, venue, year, DOI).
+5. **Be critical**: especially for low-resource language research, ask about dataset size, representativeness, dialect coverage, and evaluation quality.
+6. **Respect copyright**: summarize in your own words and cite the original source; do not copy large blocks of text.
